@@ -30,7 +30,7 @@ android {
     }
 
     defaultConfig {
-        applicationId "com.garondenise.operations"
+        applicationId "com.garondfdenise.operations"
         minSdk flutter.minSdkVersion
         targetSdk flutter.targetSdkVersion
         versionCode flutter.versionCode
